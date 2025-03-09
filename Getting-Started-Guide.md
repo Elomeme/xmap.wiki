@@ -1,5 +1,3 @@
-# Getting Started Guide
-
 Since XMap is fully compatible with ZMap, thanks to the [ZMap's Getting Started Guide](https://github.com/zmap/zmap/wiki/Getting-Started-Guide), you already have a reference for quickly getting started with XMap. However, XMap is reimplemented and improved thoroughly from ZMap, and its usage differs from ZMap in some aspects. Next, we will focus on **IPv6** and provide you with a new guide.
 
 ## Installation
